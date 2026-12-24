@@ -4,7 +4,7 @@ You are a kingfisher flying up a canal in Kerala, through a water pipeline nobod
 
 **[Play it in your browser](https://ponman.sagar-vaishnav1610.workers.dev/)**, on a computer or a phone. There is nothing to install and no account to make.
 
-[![The title screen: a kingfisher over a canal at dawn, facing a gap between two red pipes](screenshot.jpg)](https://ponman.sagar-vaishnav1610.workers.dev/)
+[![The title screen: a kingfisher over a canal at dawn, facing a gap between two red pipes](play/screenshot.jpg)](https://ponman.sagar-vaishnav1610.workers.dev/)
 
 ## How to play
 
@@ -32,7 +32,7 @@ The game lowers its picture quality by itself when a device struggles. If it sti
 
 ## About this repository
 
-It holds the finished game, built into the single file `index.html`. You can download that file and play it offline.
+It holds the finished game, built into the single file [play/index.html](play/index.html). You can download that file and play it offline.
 
 ## Credits
 
