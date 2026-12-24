@@ -2,9 +2,9 @@
 
 You are a kingfisher flying up a canal in Kerala, through a water pipeline nobody has finished building. *Ponman* is the Malayalam word for kingfisher.
 
-**[Play it in your browser](https://sarvaish0.github.io/ponman/)**, on a computer or a phone. There is nothing to install and no account to make.
+**[Play it in your browser](https://ponman.sagar-vaishnav1610.workers.dev/)**, on a computer or a phone. There is nothing to install and no account to make.
 
-[![The title screen: a kingfisher over a canal at dawn, facing a gap between two red pipes](screenshot.jpg)](https://sarvaish0.github.io/ponman/)
+[![The title screen: a kingfisher over a canal at dawn, facing a gap between two red pipes](screenshot.jpg)](https://ponman.sagar-vaishnav1610.workers.dev/)
 
 ## How to play
 
