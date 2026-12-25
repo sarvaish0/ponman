@@ -34,6 +34,10 @@ The game lowers its picture quality by itself when a device struggles. If it sti
 
 It holds the finished game, built into the single file [play/index.html](play/index.html). You can download that file and play it offline.
 
+## License
+
+The code is under the [MIT License](LICENSE). To report a problem or suggest a change, see [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Credits
 
 The models, textures and sounds are all made in code. The lettering is [Baloo Chettan 2](https://github.com/EkType/Baloo2) by Ek Type, under the SIL Open Font License. The 3D is drawn with [three.js](https://threejs.org) (MIT).
